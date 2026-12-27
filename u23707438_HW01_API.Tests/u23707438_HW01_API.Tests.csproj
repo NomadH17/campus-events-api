@@ -19,7 +19,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\u23707438_HW01_API\u23707438_HW01_API.csproj" />
+    <ProjectReference Include="..\u23707438_HW01_API.csproj" />
   </ItemGroup>
 
 </Project>
